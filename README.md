@@ -1,10 +1,11 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Gourav Kumar. I co-founded Shimio and write pretty much all of its code. The rest of the time I'm soldering something to an ESP32 and then writing an app to talk to it." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Gourav Kumar. I co-founded Shimio and write pretty much all of its code. The rest of the time I'm soldering something to an ESP32, writing an app to talk to it, and getting AI agents to build things exactly the way I pictured them." width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-now-dark.svg"><img src="assets/label-now-light.svg" alt="Now, currently building" width="100%"></picture>
-<a href="https://shimio.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-shimio-dark.svg"><img src="assets/row-shimio-light.svg" alt="Shimio: Shimla's bazaars, online" width="100%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-now-dark.svg"><img src="assets/label-now-light.svg" alt="Now: launching 15 January" width="100%"></picture>
+<a href="https://shimio.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-shimio-dark.svg"><img src="assets/row-shimio-light.svg" alt="Shimio: local shops, online" width="100%"></picture></a>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/rule-dark.svg"><img src="assets/rule-light.svg" alt="" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/label-made-dark.svg"><img src="assets/label-made-light.svg" alt="Things I've made" width="100%"></picture>
+<a href="https://github.com/Joyboycoffee/Mimir"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-mimir-dark.svg"><img src="assets/row-mimir-light.svg" alt="Mimir" width="100%"></picture></a>
 <a href="https://github.com/Joyboycoffee/Esp-Widget"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-esp-widget-dark.svg"><img src="assets/row-esp-widget-light.svg" alt="ESP Widget" width="100%"></picture></a>
 <a href="https://github.com/Joyboycoffee/Keychain"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-keychain-dark.svg"><img src="assets/row-keychain-light.svg" alt="Spearhead Keychain" width="100%"></picture></a>
 <a href="https://github.com/Joyboycoffee/SignalRGB"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/row-signalrgb-dark.svg"><img src="assets/row-signalrgb-light.svg" alt="SignalRGB" width="100%"></picture></a>
