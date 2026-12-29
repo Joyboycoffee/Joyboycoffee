@@ -28,6 +28,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/signoff-dark.svg"><img src="assets/signoff-light.svg" alt="Thanks for scrolling this far" width="100%"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/footnote-dark.svg"><img src="assets/footnote-light.svg" alt="p.s. I froth my coffee with a power drill. It works. Don't tell anyone. My voice assistant roasts me in a Scottish accent. I asked for that." width="100%"></picture>
+
 <details>
 <summary>More links</summary>
 
